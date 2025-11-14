@@ -1,0 +1,152 @@
+# COMPLETE COMMAND REFERENCE
+
+## GIT AUTOMATION COMMANDS
+/commit              - Auto-commit with AI-generated message + push to GitHub
+/branch <name>       - Create new branch (feature/bugfix/hotfix prefix)
+/pr                  - Generate pull request with AI description
+/status              - Enhanced git status with visual formatting
+
+## LINKEDIN AUTOMATION COMMANDS
+/linkedin-search <query>        - Search LinkedIn profiles (e.g., "software engineers at Google")
+/linkedin-profile <url>         - View detailed profile information
+/linkedin-post "<content>"      - Create and publish LinkedIn post
+/linkedin-jobs <query>          - Search job opportunities with filters
+
+## ENGLISH LEARNING COMMANDS
+
+### Core Learning
+/english-start       - Initial assessment & personalized setup (10 min)
+/english-continue    - Resume from where you left off
+/english-lesson      - Next lesson in your learning path (20-30 min)
+/english-progress    - View complete progress dashboard
+
+### Skills Practice
+/english-accent      - Pronunciation & accent training (15-20 min, DAILY)
+/english-vocabulary  - Learn new words with context (10 min)
+/english-grammar     - Grammar rules & practice (15 min)
+/english-conversation - Dialogue practice (15 min)
+/english-writing     - Writing practice & feedback (20 min)
+/english-practice    - Mixed exercises & drills (15 min)
+/english-quiz        - Test your knowledge (10 min)
+
+## QUICK START EXAMPLES
+
+### Git Workflow
+cd /Users/apple/Desktop/claude/firstproject
+claude
+/status              # Check current status
+/commit              # Save changes with AI message
+/branch new-feature  # Create feature branch
+/pr                  # Create pull request
+
+### LinkedIn Job Search
+claude
+/linkedin-jobs "python developer remote"
+/linkedin-search "data scientists at Microsoft"
+
+### English Learning - Daily Routine
+claude
+/english-continue    # Starts where you left off
+
+# Morning (10 min)
+/english-accent      # Pronunciation practice
+
+# Evening (20 min)
+/english-lesson      # Continue learning
+/english-progress    # Check progress
+
+## RECOMMENDED STUDY PLAN
+
+### Beginner (15 min/day)
+Mon: /english-vocabulary + /english-accent
+Tue: /english-lesson
+Wed: /english-grammar + /english-accent
+Thu: /english-practice
+Fri: /english-quiz + /english-progress
+
+### Intermediate (30 min/day)
+Daily AM: /english-vocabulary + /english-accent (10 min)
+Daily PM: /english-lesson + /english-practice (20 min)
+Weekly: /english-conversation (3x), /english-quiz (1x)
+
+### Advanced (60 min/day)
+AM: /english-lesson + /english-vocabulary (20 min)
+Midday: /english-grammar + /english-accent (20 min)
+PM: /english-conversation + /english-writing (20 min)
+
+## FEATURES
+
+### Git Automation
+✓ AI-generated commit messages (Conventional Commits format)
+✓ Automatic push to GitHub
+✓ Branch naming conventions
+✓ PR generation with change summaries
+✓ Confirmation before destructive actions
+
+### LinkedIn Integration
+✓ Profile search by title/company/location
+✓ Detailed profile viewing
+✓ Automated content posting
+✓ Job search with filters
+✓ OAuth authentication
+
+### English Learning System
+✓ Personalized assessment based on native language
+✓ Target accent selection (US/UK/International/AU)
+✓ Native language-specific pronunciation training
+✓ Problem sound identification & practice
+✓ Progress tracking with streaks & achievements
+✓ Interactive lessons & exercises
+✓ Daily study plans
+✓ Auto-save & resume functionality
+
+## NATIVE LANGUAGE SUPPORT
+
+Pronunciation training customized for:
+- Spanish/Portuguese: TH, V/B, short vowels, H sound
+- Chinese: R/L, TH, final consonants, clusters
+- Hindi/Urdu: W/V, word stress, weak forms
+- Arabic: P/B, vowel length, TH sounds
+- Japanese/Korean: R/L, F/H, clusters
+- French/German: TH, W sounds, rhythm
+- Russian: TH, W/V, articles
+
+## TARGET ACCENTS
+
+Choose your accent goal:
+🇺🇸 American English (General American)
+🇬🇧 British English (RP/Standard)
+🌐 International English (Clear/Neutral)
+🇦🇺 Australian English
+
+## FILE LOCATIONS
+
+Commands: /Users/apple/Desktop/claude/.claude/commands/
+Config: /Users/apple/Desktop/claude/.claude/config/
+Progress: ~/.english-learning/user-profile.json
+React UI: /Users/apple/Desktop/claude/english-learning-app/
+
+## DOCUMENTATION
+
+Complete guides available:
+- COMPLETE_SYSTEM_GUIDE.md - Master guide for all systems
+- ENGLISH_LEARNING_GUIDE.md - Full English learning documentation
+- GIT_AUTOMATION_GUIDE.md - Git workflow guide
+- LINKEDIN_AUTOMATION_GUIDE.md - LinkedIn integration guide
+- english-learning-app/PROJECT_STRUCTURE.md - React UI architecture
+- english-learning-app/SETUP_GUIDE.md - UI setup instructions
+
+## TIPS FOR SUCCESS
+
+1. Practice DAILY (even 5 min) - consistency beats intensity
+2. Use /english-continue every session - auto-resumes progress
+3. Record yourself weekly - track pronunciation improvement
+4. Focus on YOUR problem sounds - personalized to native language
+5. Combine UI + CLI - visual progress + detailed practice
+6. Set daily reminders - build the habit
+7. Track streaks - use /english-progress weekly
+
+## GETTING HELP
+
+All commands include built-in guidance and help.
+Just type the command and follow the prompts!
